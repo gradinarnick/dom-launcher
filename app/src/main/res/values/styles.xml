@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Дом</string>
+    <string name="access_desc">Нужно, чтобы открывать пункт управления и уведомления свайпом сверху. Содержимое экрана не читается.</string>
+    <style name="Home" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
